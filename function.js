@@ -67,10 +67,10 @@ arrow_variable("arrow function called")
 ////////////////////////////////normal function////////////////////////////////////
 function veg(){
     console.log("call for veg only");
-    
+
 }
 function non_veg(biryani){
-    console.log("call for non veg only",biryani);
+    console.log("calling for non-veg only",biryani);
     
 }
 non_veg("chicken")

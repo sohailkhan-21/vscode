@@ -26,8 +26,7 @@ function back(){
         },5000);
         })
 }
-go()
-.then(val=>{console.log(val);return buy()})
+go().then(val=>{console.log(val);return buy()})
 .then(val=>{console.log(val);return get()})
 .then(val=>{console.log(val);return back()})
 .then(val=>{console.log(val)})
