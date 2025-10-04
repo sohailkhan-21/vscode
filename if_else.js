@@ -79,3 +79,10 @@ else if(mark>=40 && mark<=49){
 else{
     console.log("Fail");
 }
+//updated in branch sohail
+else{
+    console.log("Fail");
+}
+else{
+    console.log("Fail");
+}
