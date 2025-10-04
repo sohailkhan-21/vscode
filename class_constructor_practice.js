@@ -1,10 +1,10 @@
 class aeroplane{
-    constructor (starting,destination,time_arrival,time_depart,passenger_name){
+    constructor (starting,destination,time_arrival,time_depart,passenger_nam){
         this.starting=starting;
         this.destination=destination;
         this.time_arrival=time_arrival;
         this.time_depart=time_depart;
-        this.passenger_name=passenger_name;
+        this.passenger_name=passenger_nam;
     }
     output_print ()
     {console.log(`Your flight start from ${this.starting}  and destination is ${this.destination}  \n You will be takeoff by ${this.time_arrival}  and and dropped by ${this.time_depart} \n  Thankyou mr and mrs ${this.passenger_name} for choosing Qatar airlines have safe journey \n`)
